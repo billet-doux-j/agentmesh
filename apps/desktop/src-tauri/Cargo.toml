@@ -1,0 +1,25 @@
+[package]
+name = "agentmesh-desktop"
+version = "0.1.0"
+description = "AgentMesh Windows desktop shell with system tray, native approval notifications, and local daemon lifecycle management."
+authors = ["billet-doux-j", "AgentMesh Contributors"]
+license = "MIT"
+repository = "https://github.com/billet-doux-j/agentmesh"
+homepage = "https://github.com/billet-doux-j/agentmesh"
+edition = "2021"
+rust-version = "1.77.2"
+
+[lib]
+name = "agentmesh_desktop_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["tray-icon", "image-png"] }
+tauri-plugin-notification = "2"
+tauri-plugin-autostart = "2"
+tauri-plugin-single-instance = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

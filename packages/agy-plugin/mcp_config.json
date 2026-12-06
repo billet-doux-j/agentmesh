@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "mcp": {
+      "command": "node",
+      "args": [
+        "<REPO_ROOT>/packages/mcp-server/dist/cli.js"
+      ],
+      "env": {
+        "AGENTMESH_AUTO_START_DAEMON": "true"
+      }
+    }
+  }
+}

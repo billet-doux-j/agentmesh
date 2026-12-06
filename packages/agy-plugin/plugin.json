@@ -1,0 +1,11 @@
+{
+  "name": "agentmesh",
+  "displayName": "AgentMesh Orchestrator",
+  "version": "0.1.0",
+  "description": "Orchestrate local sub-agents (DeepSeek Harness and future ACP/CLI workers) with real-time quota awareness, hard routing rules, DAG scheduling, and Git Worktree isolation.",
+  "suggestedPrompts": [
+    "Check available sub-agent models, remaining quotas, and active routing rules via AgentMesh",
+    "Split this feature into parallel sub-tasks and dispatch them to DeepSeek Harness in isolated Git worktrees",
+    "Review the latest AgentMesh execution plan results, request rework if tests fail, and merge verified branches"
+  ]
+}

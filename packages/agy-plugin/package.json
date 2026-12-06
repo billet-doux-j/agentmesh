@@ -1,0 +1,23 @@
+{
+  "name": "@agentmesh/agy-plugin",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Antigravity plugin bundle for AgentMesh (plugin.json, mcp_config.json, orchestrator skill, rules, and installer).",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/billet-doux-j/agentmesh.git",
+    "directory": "packages/agy-plugin"
+  },
+  "homepage": "https://github.com/billet-doux-j/agentmesh#readme",
+  "bugs": {
+    "url": "https://github.com/billet-doux-j/agentmesh/issues"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "node -e \"console.log('@agentmesh/agy-plugin: static bundle ready')\"",
+    "typecheck": "node -e \"console.log('@agentmesh/agy-plugin: static bundle ok')\"",
+    "install:local": "node ./scripts/install-agy-plugin.mjs",
+    "uninstall:local": "node ./scripts/install-agy-plugin.mjs --uninstall"
+  }
+}

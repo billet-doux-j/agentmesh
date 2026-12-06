@@ -1,0 +1,48 @@
+{
+  "name": "@agentmesh/core-daemon",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "AgentMesh local orchestration daemon: SQLite state store, workspace registry, Git Worktree isolation engine, rule router, DAG scheduler, and HTTP/WS API.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/billet-doux-j/agentmesh.git",
+    "directory": "packages/core-daemon"
+  },
+  "homepage": "https://github.com/billet-doux-j/agentmesh#readme",
+  "bugs": {
+    "url": "https://github.com/billet-doux-j/agentmesh/issues"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "agentmesh-daemon": "./dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.typecheck.json --noEmit",
+    "test": "vitest run",
+    "start": "node ./dist/cli.js"
+  },
+  "dependencies": {
+    "@agentmesh/adapter-acp": "workspace:*",
+    "@agentmesh/adapter-cli": "workspace:*",
+    "@agentmesh/adapter-dsh": "workspace:*",
+    "@agentmesh/shared": "workspace:*",
+    "ws": "^8.23.1",
+    "zod": "^3.24.4"
+  },
+  "devDependencies": {
+    "@types/ws": "^8.18.2"
+  }
+}

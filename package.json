@@ -1,0 +1,36 @@
+{
+  "name": "agentmesh",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "Windows multi-AI-Agent orchestration hub with real-time quota awareness, DAG scheduling, and Git Worktree isolation.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/billet-doux-j/agentmesh.git"
+  },
+  "homepage": "https://github.com/billet-doux-j/agentmesh#readme",
+  "bugs": {
+    "url": "https://github.com/billet-doux-j/agentmesh/issues"
+  },
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "build": "bun run --filter '*' build",
+    "typecheck": "bun run --filter '*' typecheck",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "desktop:dev": "bun run --filter @agentmesh/desktop tauri:dev",
+    "desktop:build": "bun run --filter @agentmesh/desktop tauri:build"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.4"
+  }
+}

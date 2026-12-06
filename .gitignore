@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
+dist/
+build/
+out/
+coverage/
+*.tsbuildinfo
+
+# Tauri / Rust
+apps/desktop/src-tauri/target/
+apps/desktop/src-tauri/gen/
+
+# Local runtime state & secrets (NEVER commit)
+.env
+.env.*
+*.local
+.agentmesh/
+.agentmesh-backups/
+*.sqlite
+*.sqlite*
+*.db
+*.db-*
+*.pem
+*.key
+bridge-token*
+runtime-secret*
+daemon.runtime.json
+bridge.runtime.json
+
+# Logs & temp
+*.log
+npm-debug.log*
+tmp/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,6 @@
+# AgentMesh DSH Bridge Plugin — Cordis bundle patch
+# Mounted into DSH Desktop profile via:
+#   dsh plugin --profile desktop add link:<REPO_ROOT>\packages\dsh-bridge-plugin
+- insert:
+    - id: agentmesh-dsh-bridge
+      name: '@agentmesh/dsh-bridge-plugin'
